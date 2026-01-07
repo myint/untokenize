@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "untokenize"
+authors = [
+    {name = "Steven Myint"},
+]
+description = "Transforms tokens into original source code (while preserving whitespace)"
+dynamic = ["version"]
+keywords = ["tokenize", "untokenize", "transform", "generate"]
+readme = "README.rst"
+classifiers = [
+    "Intended Audience :: Developers",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+]
+license = "MIT"
+
+[tool.setuptools.dynamic]
+version = {attr = "untokenize.__version__"}
+
+[tool.setuptools]
+py-modules = ["untokenize"]
